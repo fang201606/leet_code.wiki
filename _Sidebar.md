@@ -1,2 +1,3 @@
-# 数据结构
-## 队列&栈
+- 数据结构
+  - [队列&栈](/queue_stack/introduction.md)
+    - [队列:先入先出的数据结构](/queue_stack/queue_first_in_first_out_data_structure.md)
